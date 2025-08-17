@@ -1,0 +1,45 @@
+.text-justfy{
+    text-align: justify;
+}
+.navbar-nav .nav-link{
+    color: black;
+    background: white;
+    margin-left: 10px;
+    margin-right: 10px;
+    padding-left: 20px !important;
+    padding-right: 20px !important;
+    transition: .5s linear all !important;
+}
+.navbar-nav .nav-link:hover{
+    color: white;
+    background: black;
+}
+.navbar-nav .nav-link.active{
+    color: white;
+    background: black;
+}.about-img img{
+    border: 3px solid rgb(15, 201, 239);
+    border-radius: 10px;
+}
+#Gallery h1{
+    font-size: 30px;
+    font-style: oblique;
+}
+body{
+    background-image:url(https://i.sstatic.net/zGR9G.jpg);
+    background-repeat: repeat;
+    background-size: cover;
+    background-position: center;
+}
+.card1 li:hover{
+    background-color: rgb(18, 8, 68);  
+}
+
+li{
+    border-radius: 2px;
+    margin-bottom: 5px;
+}
+.card1{
+    background-color: rgb(136, 93, 93);
+    border-radius: 3px;
+}
